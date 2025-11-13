@@ -10,3 +10,4 @@ describe("Inventory Usage", () => {
 });
 
 // To select each item and see it in the basket
+// Use a for each
