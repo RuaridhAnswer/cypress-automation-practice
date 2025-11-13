@@ -1,6 +1,6 @@
 ## Test Framework Setup Instructions
 
-* Clone the repo by running ```` git clone XYZ ```` in the terminal.
+* Clone the repo by running ```` git clone https://github.com/RuaridhAnswer/cypress-automation-practice.git ```` in the terminal.
 * Run ```` cd cypress-automation-practice ````.
 * Install the required dependencies by running ```` npm install ````.
 * Launch Cypress by running ```` npx cypress open ```` in the terminal.
